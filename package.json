@@ -1,0 +1,19 @@
+{
+  "name": "exam_e2e_andreas",
+  "version": "1.0.0",
+  "description": "e2e exam reading list",
+  "main": "index.js",
+  "scripts": {
+    "test-e2e": "playwright test",
+    "test-e2e-headed": "playwright test --headed",
+    "test-e2e-debug": "playwright test --debug"
+  },
+  "keywords": [],
+  "author": "Andreas Dahlen",
+  "license": "ISC",
+  "type": "module",
+  "devDependencies": {
+    "@playwright/test": "^1.60.0",
+    "@types/node": "^25.9.1"
+  }
+}
