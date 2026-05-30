@@ -57,7 +57,15 @@ npm run test-e2e-debug -- example.spec.js
 
 ### 2. Navigation
 
+> - Started with writing user stories for navigation features, which helped in defining the test cases and ensuring that all important scenarios were covered.
 
+> - Used getByTestId and toBeVisible as the priority for selecting elements and asserting their visibility, which made the tests more reliable and easier to maintain.
+
+> - ToBeAttached as secondary assertion if its not necessarily visible but should be in the DOM.
+
+> - Used getByText as fallback for selecting elements when getByTestId was not available, which provided a more flexible way to locate elements based on their text content.
+
+### 3. Catalog
 
 
 
