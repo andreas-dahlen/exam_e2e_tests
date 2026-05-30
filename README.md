@@ -13,17 +13,20 @@ The URL is configured as `baseURL` in `playwright.config.js`.
 
 
 1. **Script Command API**
-2. **Navigation:** (`navigation.spec.js`)
-3. **Catalog:** (`catalog.spec.js`)
-4. **AddBook:** (`addbook.spec.js` )
-5. **myBooks:** (`mybooks.spec.js` )
-6. **Statistics:** (`statistics.spec.js`) 
+2. **The workflow and approach**
 
 ---
 
 ## 1. Script Command API
 
   #### **The following commands are available to run all tests:**
+
+  ### available test suites:
+  1. **Navigation:** (`navigation.spec.js`)
+  2. **Catalog:** (`catalog.spec.js`)
+  3. **AddBook:** (`addbook.spec.js` )
+  4. **myBooks:** (`mybooks.spec.js` )
+  5. **Statistics:** (`statistics.spec.js`) 
 
 ````bash
 npm run test-e2e
@@ -55,21 +58,15 @@ npm run test-e2e-debug -- example.spec.js
 
 ---
 
-### 2. Navigation
+## 2. The workflow and approach
 
-> - Started with writing user stories for navigation features, which helped in defining the test cases and ensuring that all important scenarios were covered.
+> - Started with writing user stories for navigation features Then implemented the tests for navigation features, and then moved on to the next features in the order of priority. This approach helped to ensure that the most critical features were tested first and that the tests were organized in a logical and efficient manner.
 
 > - Used getByTestId and toBeVisible as the priority for selecting elements and asserting their visibility, which made the tests more reliable and easier to maintain.
 
 > - ToBeAttached as secondary assertion if its not necessarily visible but should be in the DOM.
 
 > - Used getByText as fallback for selecting elements when getByTestId was not available, which provided a more flexible way to locate elements based on their text content.
-
-### 3. Catalog
-
-
-
-
 
 ## Installation
 ### Notes

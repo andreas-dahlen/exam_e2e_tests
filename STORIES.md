@@ -23,4 +23,31 @@
 
 > - "As a `user`, I want to be able to `see the title of a book`, so that I can `so i can identify it easily`."
 
+ > - "As a `user`, I want to be able to `have a add to favorites button`, so that I can `have the option to make a collection`."
+
 > - "As a `user`, I want to be able to `mark and unmark a book as favorite`, so that I can `see it with a heart icon that indicates it is a favorite and remove it`."
+
+## 3. AddBook
+
+> - "As a `user`, I want to be able to `read a label for the fields`, so that I can `understand what information to provide`."
+
+> - "As a `user`, I want to be able to `see the add book form`, so that I can `see the fields needed to add a book`."
+
+> - "As a `user`, I want to `there to be a submit button`, so that I can `submit the form`."
+
+> - "As an `administrator`, I want `the submit button to be disabled when an input is missing`, so that `you can't submit an incomplete form`."
+
+> - "As a `user`, I want to be able to `add a new book to the catalog`, so that I can `share my favorite books with others`."
+
+## 4. myBooks
+
+> - "As a `user`, I want `my bookshelf to be empty by default`, so that I can `add books to it later`."
+
+> - "As a `user`, I want to be able to `see my favorite books`, so that I can `easily access the books I have marked as favorites`."
+
+> - "As a `user`, I want to be able to `remove books from my bookshelf`, so that I can `can change my mind about my selections`."
+
+> - "As a `user`, I want to be able to `see the title of the book in my bookshelf`, so that I can `identify it easily`."
+
+> - "As a `user`, I want to be able to `see the books order`, so that I can `easily navigate my collection`."
+
