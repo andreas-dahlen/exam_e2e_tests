@@ -7,7 +7,7 @@ test.describe('add book', () => {
     await page.getByTestId("add-book").click()
   })
 
-  // "As a user, I want to be able to read a label for the fields, so that I can understand what information to provide."
+  // "As a user, I want to be able to read a descriptive label for the fields, so that I can understand what information to provide."
   test('should show input labels', async ({ page }) => {
     await expect(page.getByLabel("Titel")).toBeVisible()
     await expect(page.getByLabel("Författare")).toBeVisible()
@@ -24,15 +24,13 @@ test.describe('add book', () => {
     await expect(page.getByTestId('add-submit')).toBeVisible()
   })
 
-
-  // "As an administrator, I want the submit button to be disabled when an input is missing, so that you can't submit an incomplete form."
+  // "As an user, I want the button to be disabled when an input is missing, so that i can't accidentally submit incomplete or invalid data." 
   test('button should be disabled', async ({ page }) => {
     await expect(page.getByTestId('add-submit')).toBeDisabled()
   })
 
   // "As a user, I want to be able to add a new book to the catalog, so that I can share my favorite books with others."
   test('book should be added to catalog', async ({ page }) => {
-    //need to add text to both fields and the click submit button... then go over to katalog and do a query of visibilty of book...
     await page.getByTestId("add-input-title").fill('Test Book')
     await page.getByTestId("add-input-author").fill('test Author')
 
@@ -40,6 +38,5 @@ test.describe('add book', () => {
     await page.getByTestId("catalog").click()
 
     await expect(page.getByTestId("star-Test Book")).toBeVisible()
-
   })
 })

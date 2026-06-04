@@ -30,15 +30,12 @@ test.describe('Navigation', () => {
     await expect(page.getByTestId("stars-count")).toBeVisible()
   })
 
-
-  /*"As a user, I want to be able to get back to the homepage, so that I can easily access the catalog." */
+  /* "As a user, I want to be able to get back to the homepage, so that I can easily access the catalog." */
   test('can get to catalog page', async ({ page }) => {
     await page.getByTestId("statistics").click()
     await page.getByTestId("catalog").click()
     await expect(
       page.getByText(/Välj dina favoriter/i)
     ).toBeVisible()
-
-    //change to page.locator(.catalog) ?
   })
 })
