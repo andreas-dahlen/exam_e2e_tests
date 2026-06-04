@@ -8,7 +8,7 @@ test.describe('Statistics', () => {
   })
 
   // "As an administrator, I want to be able to see the total number of books in the catalog, so that I can understand the size of the collection."
-  test('i can see number of books', async ({ page }) => {
+  test('i can see number of books text', async ({ page }) => {
     await expect(page.getByTestId("book-count")).not.toBeEmpty()
   })
 
@@ -18,10 +18,10 @@ test.describe('Statistics', () => {
   }
 
   // "As an administrator, I want to be able to see the total number of books change when a new book is added`, so that I can monitor the growth of the collection."
-  test('i can see number of books change', async ({ page }) => {
+  test('i can see number of books change when i add a book', async ({ page }) => {
     const beforeText = await page.getByTestId("book-count").innerText()
     const beforeNumber = getNumberFromText(beforeText)
-    // expect(beforeNumber).toBe(13) //NOTE! removed this part due to test frigility due to changes in amount of books.
+    // expect(beforeNumber).toBe(13) //NOTE! removed this part due to test frigility due to possible changes in amount of books.
     await page.getByTestId("add-book").click()
 
     await page.getByTestId("add-input-title").fill('Test Book')
@@ -36,7 +36,7 @@ test.describe('Statistics', () => {
   })
 
   // "As an administrator, I want to be able to see the total number of favorites, so that I can easily track the amount of user engagement."
-  test('can i see number of favorited books', async ({ page }) => {
+  test('can i see favorited books', async ({ page }) => {
     await expect(page.getByTestId("stars-count")).not.toBeEmpty()
   })
 
@@ -56,6 +56,5 @@ test.describe('Statistics', () => {
 
     expect(after).toBe(before + 1)
   })
-
 })
 

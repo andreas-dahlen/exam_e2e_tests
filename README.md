@@ -72,4 +72,4 @@ npm run test-e2e-debug -- example.spec.js
 
 >*note:*
 
-- `page.locator()` was used as a fallback strategy when `getByTestId()` was too specific and could make the tests brittle. For example, `page.locator('[data-testid^="star-"]')` was used to locate star-rating elements with dynamic IDs, making the tests resilient to book title changes.
+- `page.locator()` was used as a fallback strategy when `getByTestId()` was too specific and could make the tests brittle. For example, `page.locator('[data-testid^="star-"]')` was used to locate star-rating elements with dynamic IDs, making the tests resilient to book title changes or/and removals.
